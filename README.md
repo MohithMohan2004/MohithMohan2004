@@ -37,7 +37,7 @@
 | [**ReFlow-AI**](https://github.com/MohithMohan2004/ReFlow-AI) | Matches Bengaluru sewage treatment plants with buyers of treated wastewater. |
 | [**sharkfromspace**](https://github.com/MohithMohan2004/sharkfromspace) | Estimates the probability of shark presence at a location. NASA Space Apps 2025. |
 | [**disaster-relief**](https://github.com/MohithMohan2004/disaster-relief) | Generates risk maps from historical natural-disaster data. |
-| [**qec-decoder**](https://github.com/MohithMohan2004/qec-decoder) | Surface-code decoder for quantum error correction, comparing PyMatching with neural decoders. |
+| [**SherlockAI**](https://github.com/MohithMohan2004/SherlockAI) | Multi-agent investigation workflow that analyses uploaded documents. |
 
 ## GitHub Stats
 
